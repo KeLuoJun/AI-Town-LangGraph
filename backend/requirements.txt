@@ -1,0 +1,24 @@
+# FastAPI后端依赖
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+requests>=2.31.0
+
+# CORS支持
+python-multipart>=0.0.6
+
+# 测试工具
+pytest>=7.4.0
+httpx>=0.25.0
+
+# LangGraph多智能体框架
+langgraph>=0.2.74
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# LLM提供商支持
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+
+# 数据处理
+python-dotenv>=1.0.0
